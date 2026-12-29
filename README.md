@@ -1,13 +1,37 @@
+<div align="center">
+
 # Merhaba, ben Alaaddin! 👋
 
-Web araçları, otomasyon scriptleri ve dijital çözümler geliştiriyorum.
+**Web Geliştirici · Otomasyon · Dijital Araçlar**
 
-## 🚀 Öne Çıkan Projelerim
+Kullanışlı web araçları, otomasyon scriptleri ve yaratıcı dijital projeler geliştiriyorum.
 
-* **Görsel Format Dönüştürücü** - Tarayıcı tabanlı hızlı dönüştürme aracı.
-* **HTML to PDF Aracı** - Tek dosyalık pratik dönüştürücü.
-* **Python Otomasyon & Oyun** - Kivy ve Python ile geliştirilmiş projeler.
+</div>
 
-## 🛠️ Kullandığım Teknolojiler
+## 🚀 Öne Çıkan Projeler
 
-`HTML5` `CSS3` `JavaScript` `Python` `Git`
+| Proje | Açıklama |
+| --- | --- |
+| 🖼️ **Görsel Format Dönüştürücü** | Tarayıcı üzerinden görsel formatlarını dönüştürmeye yardımcı olan araç. |
+| 📄 **HTML to PDF Aracı** | HTML içeriğini PDF biçimine dönüştürmek için pratik, tek dosyalık araç. |
+| 🐍 **Python Otomasyon & Oyun** | Python ve Kivy ile geliştirdiğim otomasyon ve oyun projeleri. |
+
+## 🛠️ Teknolojiler
+
+| Alan | Araçlar |
+| --- | --- |
+| Web | `HTML5` · `CSS3` · `JavaScript` |
+| Python | `Python` · `Kivy` |
+| Sürüm kontrolü | `Git` · `GitHub` |
+
+## 🎯 Çalışma Alanlarım
+
+- Tarayıcı tabanlı yardımcı araçlar
+- Tekrarlanan işleri kolaylaştıran otomasyonlar
+- Etkileşimli arayüzler ve küçük oyunlar
+
+<div align="center">
+
+Projelerimi geliştirmeye ve yeni fikirler denemeye devam ediyorum. ✨
+
+</div>
