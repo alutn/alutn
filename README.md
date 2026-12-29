@@ -1,16 +1,13 @@
-## Hi there 👋
+# Merhaba, ben Alaaddin! 👋
 
-<!--
-**jeepo03/jeepo03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web araçları, otomasyon scriptleri ve dijital çözümler geliştiriyorum.
 
-Here are some ideas to get you started:
+## 🚀 Öne Çıkan Projelerim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Görsel Format Dönüştürücü** - Tarayıcı tabanlı hızlı dönüştürme aracı.
+* **HTML to PDF Aracı** - Tek dosyalık pratik dönüştürücü.
+* **Python Otomasyon & Oyun** - Kivy ve Python ile geliştirilmiş projeler.
+
+## 🛠️ Kullandığım Teknolojiler
+
+`HTML5` `CSS3` `JavaScript` `Python` `Git`
