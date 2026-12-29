@@ -1,37 +1,45 @@
 <div align="center">
 
-# Merhaba, ben Alaaddin! 👋
+![Alaaddin Üstün — Web Geliştirme, Otomasyon ve Dijital Araçlar](./profile-banner.svg)
 
-**Web Geliştirici · Otomasyon · Dijital Araçlar**
+**Web geliştirici · Python otomasyonları · Etkileşimli arayüzler**
 
-Kullanışlı web araçları, otomasyon scriptleri ve yaratıcı dijital projeler geliştiriyorum.
+[Kişisel web sitem](https://alaaddin.epizy.com) · [GitHub profilim](https://github.com/jeepo03)
 
 </div>
 
-## 🚀 Öne Çıkan Projeler
+## 👋 Hakkımda
 
-| Proje | Açıklama |
+Ben Alaaddin Üstün. Tarayıcıda çalışan pratik araçlar, otomasyon scriptleri ve etkileşimli dijital deneyimler geliştiriyorum. Motosiklet ve havadan görüntüleme de ilgi alanlarım arasında.
+
+## 🚀 Öne Çıkan Çalışmalar
+
+| Çalışma | Odak |
 | --- | --- |
-| 🖼️ **Görsel Format Dönüştürücü** | Tarayıcı üzerinden görsel formatlarını dönüştürmeye yardımcı olan araç. |
-| 📄 **HTML to PDF Aracı** | HTML içeriğini PDF biçimine dönüştürmek için pratik, tek dosyalık araç. |
-| 🐍 **Python Otomasyon & Oyun** | Python ve Kivy ile geliştirdiğim otomasyon ve oyun projeleri. |
+| 🖼️ **Görsel Format Dönüştürücü** | Görselleri tarayıcı üzerinden farklı biçimlere dönüştürme. |
+| 📄 **HTML to PDF Aracı** | HTML içeriğini PDF olarak dışa aktarmaya yönelik tek dosyalık araç. |
+| 🐍 **Python Otomasyon & Oyun** | Python ve Kivy ile otomasyon ve etkileşimli oyun çalışmaları. |
 
-## 🛠️ Teknolojiler
+## 🛠️ Teknoloji Setim
 
-| Alan | Araçlar |
+| Alan | Teknolojiler |
 | --- | --- |
-| Web | `HTML5` · `CSS3` · `JavaScript` |
-| Python | `Python` · `Kivy` |
-| Sürüm kontrolü | `Git` · `GitHub` |
+| Web | `HTML5` `CSS3` `JavaScript` |
+| Uygulama ve otomasyon | `Python` `Kivy` |
+| Geliştirme iş akışı | `Git` `GitHub` |
 
-## 🎯 Çalışma Alanlarım
+## 🎯 Odaklandığım Konular
 
-- Tarayıcı tabanlı yardımcı araçlar
-- Tekrarlanan işleri kolaylaştıran otomasyonlar
-- Etkileşimli arayüzler ve küçük oyunlar
+- Kullanımı kolay, mobil uyumlu web araçları
+- Tekrarlanan işleri hızlandıran otomasyonlar
+- Etkileşimli arayüzler ve yaratıcı uygulamalar
+
+## 🌐 Bağlantı
+
+Çalışmalarımı [kişisel web sitemden](https://alaaddin.epizy.com) takip edebilir, GitHub üzerinden benimle bağlantı kurabilirsiniz.
 
 <div align="center">
 
-Projelerimi geliştirmeye ve yeni fikirler denemeye devam ediyorum. ✨
+**Profilimi ziyaret ettiğiniz için teşekkürler!** ✨
 
 </div>
