@@ -16,7 +16,7 @@ Ben Alaaddin Üstün. Tarayıcıda çalışan pratik araçlar, otomasyon scriptl
 
 | Proje | Açıklama | Bağlantılar |
 | --- | --- | --- |
-| **PixelForge** | Görsel format dönüştürme ve toplu işlem arayüzü. | [Kod](https://github.com/alutn/pixelforge) · [Demo](https://alutn.github.io/pixelforge/) · [Video](https://github.com/alutn/pixelforge/blob/main/demo/tanitim.mp4) |
+| **PixelForge** | Görsel format dönüştürme, boyutlandırma ve toplu işlem arayüzü. | [Kod](https://github.com/alutn/pixelforge) · [Demo](https://alutn.github.io/pixelforge/) · [Video](https://github.com/alutn/pixelforge/blob/main/demo/tanitim.mp4) |
 | **GridCut Studio** | Görselleri üçlü Instagram ızgaralarına ayırma aracı. | [Kod](https://github.com/alutn/gridcut-studio) · [Demo](https://alutn.github.io/gridcut-studio/) · [Video](https://github.com/alutn/gridcut-studio/blob/main/demo/tanitim.mp4) |
 | **AcroWeb Studio** | PDF sayfalarını ve metinlerini düzenlemeye yönelik web arayüzü. | [Kod](https://github.com/alutn/acro-web-studio) · [Demo](https://alutn.github.io/acro-web-studio/) · [Video](https://github.com/alutn/acro-web-studio/blob/main/demo/tanitim.mp4) |
 
@@ -40,7 +40,8 @@ Ben Alaaddin Üstün. Tarayıcıda çalışan pratik araçlar, otomasyon scriptl
 
 ### 📊 GitHub özeti
 
-29 Aralık 2026 itibarıyla **4 herkese açık depo** ve **3 canlı web demosu**. [Katkı geçmişi](https://github.com/alutn?tab=overview) GitHub profilimde görüntülenebilir.
+- **3 canlı web demosu** GitHub Pages üzerinde yayında ve otomatik Playwright testleriyle doğrulanıyor.
+- Tüm projeler ve katkı geçmişi [depolarım](https://github.com/alutn?tab=repositories) ve [profil özetim](https://github.com/alutn?tab=overview) üzerinden incelenebilir.
 
 ## English
 
@@ -48,7 +49,7 @@ I'm Alaaddin Üstün, a web developer building practical browser tools, Python a
 
 ### Featured projects
 
-- **[PixelForge](https://github.com/alutn/pixelforge)** — Image format conversion and batch processing interface. [Live demo](https://alutn.github.io/pixelforge/)
+- **[PixelForge](https://github.com/alutn/pixelforge)** — Image format conversion, resizing, and batch processing interface. [Live demo](https://alutn.github.io/pixelforge/)
 - **[GridCut Studio](https://github.com/alutn/gridcut-studio)** — Split images into three-part Instagram grids. [Live demo](https://alutn.github.io/gridcut-studio/)
 - **[AcroWeb Studio](https://github.com/alutn/acro-web-studio)** — A web interface for editing PDF pages and text. [Live demo](https://alutn.github.io/acro-web-studio/)
 
