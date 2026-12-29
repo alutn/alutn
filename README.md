@@ -16,9 +16,9 @@ Ben Alaaddin Üstün. Tarayıcıda çalışan pratik araçlar, otomasyon scriptl
 
 | Proje | Açıklama | Bağlantılar |
 | --- | --- | --- |
-| **PixelForge** | Görsel format dönüştürme ve toplu işlem arayüzü. | [Kod](https://github.com/jeepo03/pixelforge) · [Demo](https://jeepo03.github.io/pixelforge/) |
-| **GridCut Studio** | Görselleri üçlü Instagram ızgaralarına ayırma aracı. | [Kod](https://github.com/jeepo03/gridcut-studio) · [Demo](https://jeepo03.github.io/gridcut-studio/) |
-| **AcroWeb Studio** | PDF sayfalarını ve metinlerini düzenlemeye yönelik web arayüzü. | [Kod](https://github.com/jeepo03/acro-web-studio) · [Demo](https://jeepo03.github.io/acro-web-studio/) |
+| **PixelForge** | Görsel format dönüştürme ve toplu işlem arayüzü. | [Kod](https://github.com/jeepo03/pixelforge) · [Demo](https://jeepo03.github.io/pixelforge/) · [Video](https://github.com/jeepo03/pixelforge/blob/main/demo/tanitim.mp4) |
+| **GridCut Studio** | Görselleri üçlü Instagram ızgaralarına ayırma aracı. | [Kod](https://github.com/jeepo03/gridcut-studio) · [Demo](https://jeepo03.github.io/gridcut-studio/) · [Video](https://github.com/jeepo03/gridcut-studio/blob/main/demo/tanitim.mp4) |
+| **AcroWeb Studio** | PDF sayfalarını ve metinlerini düzenlemeye yönelik web arayüzü. | [Kod](https://github.com/jeepo03/acro-web-studio) · [Demo](https://jeepo03.github.io/acro-web-studio/) · [Video](https://github.com/jeepo03/acro-web-studio/blob/main/demo/tanitim.mp4) |
 
 <table>
   <tr>
@@ -31,6 +31,12 @@ Ben Alaaddin Üstün. Tarayıcıda çalışan pratik araçlar, otomasyon scriptl
 ### 🛠️ Teknolojiler
 
 ![HTML, CSS, JavaScript, Python, Kivy, Git](./tech-stack.svg)
+
+### 🧪 Otomatik testler
+
+[![PixelForge testleri](https://github.com/jeepo03/pixelforge/actions/workflows/tests.yml/badge.svg)](https://github.com/jeepo03/pixelforge/actions/workflows/tests.yml)
+[![GridCut testleri](https://github.com/jeepo03/gridcut-studio/actions/workflows/tests.yml/badge.svg)](https://github.com/jeepo03/gridcut-studio/actions/workflows/tests.yml)
+[![AcroWeb testleri](https://github.com/jeepo03/acro-web-studio/actions/workflows/tests.yml/badge.svg)](https://github.com/jeepo03/acro-web-studio/actions/workflows/tests.yml)
 
 ### 📊 GitHub özeti
 
