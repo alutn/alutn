@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="40" viewBox="0 0 720 40" role="img" aria-label="HTML5, CSS3, JavaScript, Python, Kivy, Git">
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#fff">
+    <rect x="0" y="2" width="108" height="36" rx="8" fill="#c2410c"/><text x="54" y="25">HTML5</text>
+    <rect x="122" y="2" width="108" height="36" rx="8" fill="#1d4ed8"/><text x="176" y="25">CSS3</text>
+    <rect x="244" y="2" width="108" height="36" rx="8" fill="#facc15"/><text x="298" y="25" fill="#172033">JavaScript</text>
+    <rect x="366" y="2" width="108" height="36" rx="8" fill="#25638c"/><text x="420" y="25">Python</text>
+    <rect x="488" y="2" width="108" height="36" rx="8" fill="#287445"/><text x="542" y="25">Kivy</text>
+    <rect x="610" y="2" width="108" height="36" rx="8" fill="#b13d24"/><text x="664" y="25">Git</text>
+  </g>
+</svg>

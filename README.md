@@ -4,42 +4,52 @@
 
 **Web geliştirici · Python otomasyonları · Etkileşimli arayüzler**
 
-[Kişisel web sitem](https://alaaddin.epizy.com) · [GitHub profilim](https://github.com/jeepo03)
+[🇹🇷 Türkçe](#türkçe) · [🇬🇧 English](#english) · [🌐 Web sitesi](https://alaaddin.epizy.com)
 
 </div>
 
-## 👋 Hakkımda
+## Türkçe
 
 Ben Alaaddin Üstün. Tarayıcıda çalışan pratik araçlar, otomasyon scriptleri ve etkileşimli dijital deneyimler geliştiriyorum. Motosiklet ve havadan görüntüleme de ilgi alanlarım arasında.
 
-## 🚀 Öne Çıkan Çalışmalar
+### 🚀 Öne çıkan projeler
 
-| Çalışma | Odak |
-| --- | --- |
-| 🖼️ **Görsel Format Dönüştürücü** | Görselleri tarayıcı üzerinden farklı biçimlere dönüştürme. |
-| 📄 **HTML to PDF Aracı** | HTML içeriğini PDF olarak dışa aktarmaya yönelik tek dosyalık araç. |
-| 🐍 **Python Otomasyon & Oyun** | Python ve Kivy ile otomasyon ve etkileşimli oyun çalışmaları. |
+| Proje | Açıklama | Bağlantılar |
+| --- | --- | --- |
+| **PixelForge** | Görsel format dönüştürme ve toplu işlem arayüzü. | [Kod](https://github.com/jeepo03/pixelforge) · [Demo](https://jeepo03.github.io/pixelforge/) |
+| **GridCut Studio** | Görselleri üçlü Instagram ızgaralarına ayırma aracı. | [Kod](https://github.com/jeepo03/gridcut-studio) · [Demo](https://jeepo03.github.io/gridcut-studio/) |
+| **AcroWeb Studio** | PDF sayfalarını ve metinlerini düzenlemeye yönelik web arayüzü. | [Kod](https://github.com/jeepo03/acro-web-studio) · [Demo](https://jeepo03.github.io/acro-web-studio/) |
 
-## 🛠️ Teknoloji Setim
+<table>
+  <tr>
+    <td width="33%"><a href="https://jeepo03.github.io/pixelforge/"><img src="https://raw.githubusercontent.com/jeepo03/pixelforge/main/screenshots/preview.png" alt="PixelForge ekran görüntüsü" width="240"></a></td>
+    <td width="33%"><a href="https://jeepo03.github.io/gridcut-studio/"><img src="https://raw.githubusercontent.com/jeepo03/gridcut-studio/main/screenshots/preview.png" alt="GridCut Studio ekran görüntüsü" width="240"></a></td>
+    <td width="33%"><a href="https://jeepo03.github.io/acro-web-studio/"><img src="https://raw.githubusercontent.com/jeepo03/acro-web-studio/main/screenshots/preview.png" alt="AcroWeb Studio ekran görüntüsü" width="240"></a></td>
+  </tr>
+</table>
 
-| Alan | Teknolojiler |
-| --- | --- |
-| Web | `HTML5` `CSS3` `JavaScript` |
-| Uygulama ve otomasyon | `Python` `Kivy` |
-| Geliştirme iş akışı | `Git` `GitHub` |
+### 🛠️ Teknolojiler
 
-## 🎯 Odaklandığım Konular
+![HTML, CSS, JavaScript, Python, Kivy, Git](./tech-stack.svg)
 
-- Kullanımı kolay, mobil uyumlu web araçları
-- Tekrarlanan işleri hızlandıran otomasyonlar
-- Etkileşimli arayüzler ve yaratıcı uygulamalar
+### 📊 GitHub özeti
 
-## 🌐 Bağlantı
+29 Aralık 2026 itibarıyla **4 herkese açık depo** ve **3 canlı web demosu**. [Katkı geçmişi](https://github.com/jeepo03?tab=overview) GitHub profilimde görüntülenebilir.
 
-Çalışmalarımı [kişisel web sitemden](https://alaaddin.epizy.com) takip edebilir, GitHub üzerinden benimle bağlantı kurabilirsiniz.
+## English
 
-<div align="center">
+I'm Alaaddin Üstün, a web developer building practical browser tools, Python automation scripts, and interactive digital experiences. I'm also interested in motorcycles and aerial imaging.
 
-**Profilimi ziyaret ettiğiniz için teşekkürler!** ✨
+### Featured projects
 
-</div>
+- **[PixelForge](https://github.com/jeepo03/pixelforge)** — Image format conversion and batch processing interface. [Live demo](https://jeepo03.github.io/pixelforge/)
+- **[GridCut Studio](https://github.com/jeepo03/gridcut-studio)** — Split images into three-part Instagram grids. [Live demo](https://jeepo03.github.io/gridcut-studio/)
+- **[AcroWeb Studio](https://github.com/jeepo03/acro-web-studio)** — A web interface for editing PDF pages and text. [Live demo](https://jeepo03.github.io/acro-web-studio/)
+
+### Technologies
+
+Web: HTML, CSS, JavaScript. Automation and applications: Python, Kivy. Version control: Git, GitHub.
+
+## 🌐 İletişim / Contact
+
+[Kişisel web sitesi / Personal website](https://alaaddin.epizy.com) · [GitHub](https://github.com/jeepo03)
